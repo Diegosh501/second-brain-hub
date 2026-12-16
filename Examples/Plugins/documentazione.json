@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "org.secondbrainhub.docs",
+  "name": "Kit documentazione",
+  "version": "1.0.0",
+  "summary": "Esempio di collegamenti e un monitor da avviare manualmente.",
+  "actions": [
+    {"id":"github","title":"Guida GitHub Releases","kind":"openURL","url":"https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository"},
+    {"id":"apple","title":"Guida Xcode","kind":"addResource","url":"https://developer.apple.com/xcode/"},
+    {"id":"example","title":"Sito dimostrativo","kind":"addMonitor","url":"https://example.com/"}
+  ]
+}
